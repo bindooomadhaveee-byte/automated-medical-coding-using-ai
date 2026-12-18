@@ -1,0 +1,241 @@
+note,icd10_code,description
+"Assessment: patient has high blood pressure 160/100, on amlodipine, no chest pain Advised rest and hydration.",I10,Essential (primary) hypertension
+"patient with type 2 diabetes mellitus, elevated blood glucose, on metformin Follow up in one week.",E11.9,Type 2 diabetes mellitus without complications
+"lung infection with infiltrates on x-ray, breathlessness, started antibiotics",J18.9,"Pneumonia, unspecified organism"
+"Assessment: heartburn and sour taste in mouth, worse when lying down, reflux disease No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Clinical note: heartburn and sour taste in mouth, worse when lying down, reflux disease",K21.9,Gastro-esophageal reflux disease without esophagitis
+"History: severe crushing chest pain radiating to left arm, ST elevation, troponin raised, heart attack Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"Assessment: watery diarrhoea and fever after street food, treated for stomach infection",A09,"Infectious gastroenteritis and colitis, unspecified"
+"high fever with chills and cough, crackles on auscultation, diagnosed pneumonia Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"Assessment: long standing diabetes, high HbA1c, increased thirst and frequent urination No known drug allergies.",E11.9,Type 2 diabetes mellitus without complications
+"Clinical note: lumbago with muscle spasm, pain on bending, analgesics prescribed Advised rest and hydration.",M54.5,Low back pain
+"Clinical note: hypertensive patient, bp uncontrolled, advised salt restriction and medication No known drug allergies.",I10,Essential (primary) hypertension
+"Clinical note: one sided headache with aura, vomiting, sensitivity to light and sound",G43.909,"Migraine, unspecified, not intractable"
+"Assessment: acid reflux symptoms, epigastric burning, improves with proton pump inhibitor",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Assessment: severe crushing chest pain radiating to left arm, ST elevation, troponin raised, heart attack No known drug allergies.",I21.9,"Acute myocardial infarction, unspecified"
+"acid reflux symptoms, epigastric burning, improves with proton pump inhibitor No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Chief complaint: acute diarrhea with dehydration, nausea, suspected infective gastroenteritis, ORS given Follow up in one week.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Chief complaint: sudden chest tightness with ECG changes and positive troponin, admitted to ICU",I21.9,"Acute myocardial infarction, unspecified"
+"Chief complaint: long standing diabetes, high HbA1c, increased thirst and frequent urination Advised rest and hydration.",E11.9,Type 2 diabetes mellitus without complications
+"Assessment: painful urination with lower abdominal pain, urinary tract infection, antibiotics given Advised rest and hydration.",N39.0,"Urinary tract infection, site not specified"
+"Chief complaint: patient complains of lower back pain after lifting, no leg weakness Follow up in one week.",M54.5,Low back pain
+"patient complains of lower back pain after lifting, no leg weakness",M54.5,Low back pain
+"Assessment: type 2 diabetic, blood sugar uncontrolled, advised diet and insulin review Advised rest and hydration.",E11.9,Type 2 diabetes mellitus without complications
+"Assessment: watery diarrhoea and fever after street food, treated for stomach infection Follow up in one week.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"History: patient has high blood pressure 160/100, on amlodipine, no chest pain No known drug allergies.",I10,Essential (primary) hypertension
+"History: acute myocardial infarction, sweating, chest pain, elevated cardiac enzymes Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"History: burning micturition, frequent urination, urine culture positive, uti Advised rest and hydration.",N39.0,"Urinary tract infection, site not specified"
+"Chief complaint: long standing diabetes, high HbA1c, increased thirst and frequent urination No known drug allergies.",E11.9,Type 2 diabetes mellitus without complications
+"Assessment: one sided headache with aura, vomiting, sensitivity to light and sound No known drug allergies.",G43.909,"Migraine, unspecified, not intractable"
+"Clinical note: watery diarrhoea and fever after street food, treated for stomach infection Follow up in one week.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Assessment: painful urination with lower abdominal pain, urinary tract infection, antibiotics given",N39.0,"Urinary tract infection, site not specified"
+"History: burning chest pain after meals, acid regurgitation, gerd, given omeprazole No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"acute diarrhea with dehydration, nausea, suspected infective gastroenteritis, ORS given Follow up in one week.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Assessment: patient has high blood pressure 160/100, on amlodipine, no chest pain Follow up in one week.",I10,Essential (primary) hypertension
+"acute myocardial infarction, sweating, chest pain, elevated cardiac enzymes Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"History: type 2 diabetic, blood sugar uncontrolled, advised diet and insulin review Advised rest and hydration.",E11.9,Type 2 diabetes mellitus without complications
+"Chief complaint: bronchial asthma, episodic breathlessness triggered by dust, uses inhaler Advised rest and hydration.",J45.909,"Unspecified asthma, uncomplicated"
+"Clinical note: recurrent throbbing headache with nausea and photophobia, migraine Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"Chief complaint: wheezing and shortness of breath, history of asthma, inhaler use No known drug allergies.",J45.909,"Unspecified asthma, uncomplicated"
+"Chief complaint: fever, productive cough, chest x-ray shows lung consolidation, pneumonia No known drug allergies.",J18.9,"Pneumonia, unspecified organism"
+"History: severe crushing chest pain radiating to left arm, ST elevation, troponin raised, heart attack",I21.9,"Acute myocardial infarction, unspecified"
+"History: acute diarrhea with dehydration, nausea, suspected infective gastroenteritis, ORS given Advised rest and hydration.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Clinical note: acid reflux symptoms, epigastric burning, improves with proton pump inhibitor Follow up in one week.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Chief complaint: loose stools, vomiting and abdominal cramps for two days, gastroenteritis No known drug allergies.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"type 2 diabetic, blood sugar uncontrolled, advised diet and insulin review",E11.9,Type 2 diabetes mellitus without complications
+"History: painful urination with lower abdominal pain, urinary tract infection, antibiotics given",N39.0,"Urinary tract infection, site not specified"
+"Assessment: bronchial asthma, episodic breathlessness triggered by dust, uses inhaler Follow up in one week.",J45.909,"Unspecified asthma, uncomplicated"
+"dysuria and urgency, pus cells in urine, treated for urinary infection Advised rest and hydration.",N39.0,"Urinary tract infection, site not specified"
+"Assessment: essential hypertension, headache, elevated bp readings on repeated visits Follow up in one week.",I10,Essential (primary) hypertension
+"History: lumbago with muscle spasm, pain on bending, analgesics prescribed Follow up in one week.",M54.5,Low back pain
+"Assessment: asthmatic patient with night cough and wheeze, salbutamol relief",J45.909,"Unspecified asthma, uncomplicated"
+"Clinical note: one sided headache with aura, vomiting, sensitivity to light and sound Follow up in one week.",G43.909,"Migraine, unspecified, not intractable"
+"Clinical note: sudden chest tightness with ECG changes and positive troponin, admitted to ICU",I21.9,"Acute myocardial infarction, unspecified"
+"Assessment: one sided headache with aura, vomiting, sensitivity to light and sound Follow up in one week.",G43.909,"Migraine, unspecified, not intractable"
+"History: recurrent throbbing headache with nausea and photophobia, migraine",G43.909,"Migraine, unspecified, not intractable"
+"Clinical note: acute diarrhea with dehydration, nausea, suspected infective gastroenteritis, ORS given Follow up in one week.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"migraine attack, pulsating headache, relieved by rest in dark room and triptan Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"acid reflux symptoms, epigastric burning, improves with proton pump inhibitor",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Clinical note: loose stools, vomiting and abdominal cramps for two days, gastroenteritis",A09,"Infectious gastroenteritis and colitis, unspecified"
+"fever, productive cough, chest x-ray shows lung consolidation, pneumonia Advised rest and hydration.",J18.9,"Pneumonia, unspecified organism"
+"Assessment: lumbago with muscle spasm, pain on bending, analgesics prescribed",M54.5,Low back pain
+"Assessment: lung infection with infiltrates on x-ray, breathlessness, started antibiotics Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"History: patient complains of lower back pain after lifting, no leg weakness Follow up in one week.",M54.5,Low back pain
+"patient complains of lower back pain after lifting, no leg weakness Follow up in one week.",M54.5,Low back pain
+"Assessment: bronchial asthma, episodic breathlessness triggered by dust, uses inhaler",J45.909,"Unspecified asthma, uncomplicated"
+"burning chest pain after meals, acid regurgitation, gerd, given omeprazole",K21.9,Gastro-esophageal reflux disease without esophagitis
+"History: bronchial asthma, episodic breathlessness triggered by dust, uses inhaler Follow up in one week.",J45.909,"Unspecified asthma, uncomplicated"
+"Chief complaint: heartburn and sour taste in mouth, worse when lying down, reflux disease Follow up in one week.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"History: high fever with chills and cough, crackles on auscultation, diagnosed pneumonia No known drug allergies.",J18.9,"Pneumonia, unspecified organism"
+"Chief complaint: acid reflux symptoms, epigastric burning, improves with proton pump inhibitor No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"History: recurrent throbbing headache with nausea and photophobia, migraine Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"Chief complaint: acute myocardial infarction, sweating, chest pain, elevated cardiac enzymes",I21.9,"Acute myocardial infarction, unspecified"
+"Chief complaint: heartburn and sour taste in mouth, worse when lying down, reflux disease Advised rest and hydration.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"patient has high blood pressure 160/100, on amlodipine, no chest pain No known drug allergies.",I10,Essential (primary) hypertension
+"Clinical note: patient complains of lower back pain after lifting, no leg weakness No known drug allergies.",M54.5,Low back pain
+"fever, productive cough, chest x-ray shows lung consolidation, pneumonia Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"Chief complaint: high fever with chills and cough, crackles on auscultation, diagnosed pneumonia Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"patient with type 2 diabetes mellitus, elevated blood glucose, on metformin",E11.9,Type 2 diabetes mellitus without complications
+"Assessment: asthmatic patient with night cough and wheeze, salbutamol relief",J45.909,"Unspecified asthma, uncomplicated"
+"History: dysuria and urgency, pus cells in urine, treated for urinary infection",N39.0,"Urinary tract infection, site not specified"
+"Assessment: painful urination with lower abdominal pain, urinary tract infection, antibiotics given Follow up in one week.",N39.0,"Urinary tract infection, site not specified"
+"Chief complaint: burning chest pain after meals, acid regurgitation, gerd, given omeprazole Follow up in one week.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"bronchial asthma, episodic breathlessness triggered by dust, uses inhaler Advised rest and hydration.",J45.909,"Unspecified asthma, uncomplicated"
+"Assessment: migraine attack, pulsating headache, relieved by rest in dark room and triptan Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"History: migraine attack, pulsating headache, relieved by rest in dark room and triptan No known drug allergies.",G43.909,"Migraine, unspecified, not intractable"
+"Chief complaint: lumbago with muscle spasm, pain on bending, analgesics prescribed Advised rest and hydration.",M54.5,Low back pain
+"History: patient has high blood pressure 160/100, on amlodipine, no chest pain Follow up in one week.",I10,Essential (primary) hypertension
+"long standing diabetes, high HbA1c, increased thirst and frequent urination Follow up in one week.",E11.9,Type 2 diabetes mellitus without complications
+"Assessment: essential hypertension, headache, elevated bp readings on repeated visits Follow up in one week.",I10,Essential (primary) hypertension
+"patient has high blood pressure 160/100, on amlodipine, no chest pain Follow up in one week.",I10,Essential (primary) hypertension
+"History: hypertensive patient, bp uncontrolled, advised salt restriction and medication",I10,Essential (primary) hypertension
+"Clinical note: loose stools, vomiting and abdominal cramps for two days, gastroenteritis No known drug allergies.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Chief complaint: burning micturition, frequent urination, urine culture positive, uti Advised rest and hydration.",N39.0,"Urinary tract infection, site not specified"
+"History: dysuria and urgency, pus cells in urine, treated for urinary infection No known drug allergies.",N39.0,"Urinary tract infection, site not specified"
+"History: wheezing and shortness of breath, history of asthma, inhaler use Follow up in one week.",J45.909,"Unspecified asthma, uncomplicated"
+"Assessment: lumbago with muscle spasm, pain on bending, analgesics prescribed",M54.5,Low back pain
+"Chief complaint: sudden chest tightness with ECG changes and positive troponin, admitted to ICU Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"Assessment: fever, productive cough, chest x-ray shows lung consolidation, pneumonia",J18.9,"Pneumonia, unspecified organism"
+"History: hypertensive patient, bp uncontrolled, advised salt restriction and medication No known drug allergies.",I10,Essential (primary) hypertension
+"History: dysuria and urgency, pus cells in urine, treated for urinary infection",N39.0,"Urinary tract infection, site not specified"
+"burning micturition, frequent urination, urine culture positive, uti Follow up in one week.",N39.0,"Urinary tract infection, site not specified"
+"fever, productive cough, chest x-ray shows lung consolidation, pneumonia Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"History: lumbago with muscle spasm, pain on bending, analgesics prescribed No known drug allergies.",M54.5,Low back pain
+"patient has high blood pressure 160/100, on amlodipine, no chest pain",I10,Essential (primary) hypertension
+"acute diarrhea with dehydration, nausea, suspected infective gastroenteritis, ORS given",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Assessment: migraine attack, pulsating headache, relieved by rest in dark room and triptan Follow up in one week.",G43.909,"Migraine, unspecified, not intractable"
+"Chief complaint: watery diarrhoea and fever after street food, treated for stomach infection",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Chief complaint: chronic low back pain, stiffness in lumbar region, physiotherapy advised",M54.5,Low back pain
+"patient with type 2 diabetes mellitus, elevated blood glucose, on metformin",E11.9,Type 2 diabetes mellitus without complications
+"Chief complaint: patient with type 2 diabetes mellitus, elevated blood glucose, on metformin Follow up in one week.",E11.9,Type 2 diabetes mellitus without complications
+"fever, productive cough, chest x-ray shows lung consolidation, pneumonia No known drug allergies.",J18.9,"Pneumonia, unspecified organism"
+"Chief complaint: hypertensive patient, bp uncontrolled, advised salt restriction and medication Advised rest and hydration.",I10,Essential (primary) hypertension
+"Clinical note: burning chest pain after meals, acid regurgitation, gerd, given omeprazole Follow up in one week.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Chief complaint: acid reflux symptoms, epigastric burning, improves with proton pump inhibitor No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"burning micturition, frequent urination, urine culture positive, uti",N39.0,"Urinary tract infection, site not specified"
+"Clinical note: severe crushing chest pain radiating to left arm, ST elevation, troponin raised, heart attack Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"Assessment: lung infection with infiltrates on x-ray, breathlessness, started antibiotics Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"Assessment: high fever with chills and cough, crackles on auscultation, diagnosed pneumonia No known drug allergies.",J18.9,"Pneumonia, unspecified organism"
+"Chief complaint: dysuria and urgency, pus cells in urine, treated for urinary infection No known drug allergies.",N39.0,"Urinary tract infection, site not specified"
+"History: painful urination with lower abdominal pain, urinary tract infection, antibiotics given Advised rest and hydration.",N39.0,"Urinary tract infection, site not specified"
+"Assessment: burning chest pain after meals, acid regurgitation, gerd, given omeprazole No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Chief complaint: essential hypertension, headache, elevated bp readings on repeated visits No known drug allergies.",I10,Essential (primary) hypertension
+"History: lumbago with muscle spasm, pain on bending, analgesics prescribed Follow up in one week.",M54.5,Low back pain
+"asthmatic patient with night cough and wheeze, salbutamol relief Advised rest and hydration.",J45.909,"Unspecified asthma, uncomplicated"
+"Clinical note: type 2 diabetic, blood sugar uncontrolled, advised diet and insulin review",E11.9,Type 2 diabetes mellitus without complications
+"Clinical note: acid reflux symptoms, epigastric burning, improves with proton pump inhibitor No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"painful urination with lower abdominal pain, urinary tract infection, antibiotics given Follow up in one week.",N39.0,"Urinary tract infection, site not specified"
+"Assessment: recurrent throbbing headache with nausea and photophobia, migraine Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"Chief complaint: essential hypertension, headache, elevated bp readings on repeated visits Advised rest and hydration.",I10,Essential (primary) hypertension
+"Assessment: long standing diabetes, high HbA1c, increased thirst and frequent urination Advised rest and hydration.",E11.9,Type 2 diabetes mellitus without complications
+"Clinical note: watery diarrhoea and fever after street food, treated for stomach infection No known drug allergies.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Chief complaint: patient has high blood pressure 160/100, on amlodipine, no chest pain Advised rest and hydration.",I10,Essential (primary) hypertension
+"Assessment: burning micturition, frequent urination, urine culture positive, uti Advised rest and hydration.",N39.0,"Urinary tract infection, site not specified"
+"Assessment: patient with type 2 diabetes mellitus, elevated blood glucose, on metformin No known drug allergies.",E11.9,Type 2 diabetes mellitus without complications
+"Clinical note: patient complains of lower back pain after lifting, no leg weakness Advised rest and hydration.",M54.5,Low back pain
+"History: essential hypertension, headache, elevated bp readings on repeated visits Advised rest and hydration.",I10,Essential (primary) hypertension
+"Clinical note: lumbago with muscle spasm, pain on bending, analgesics prescribed Advised rest and hydration.",M54.5,Low back pain
+"severe crushing chest pain radiating to left arm, ST elevation, troponin raised, heart attack",I21.9,"Acute myocardial infarction, unspecified"
+"History: asthmatic patient with night cough and wheeze, salbutamol relief",J45.909,"Unspecified asthma, uncomplicated"
+"chronic low back pain, stiffness in lumbar region, physiotherapy advised Follow up in one week.",M54.5,Low back pain
+"History: chronic low back pain, stiffness in lumbar region, physiotherapy advised",M54.5,Low back pain
+"Chief complaint: loose stools, vomiting and abdominal cramps for two days, gastroenteritis No known drug allergies.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Chief complaint: acute myocardial infarction, sweating, chest pain, elevated cardiac enzymes Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"Chief complaint: bronchial asthma, episodic breathlessness triggered by dust, uses inhaler",J45.909,"Unspecified asthma, uncomplicated"
+"History: acute myocardial infarction, sweating, chest pain, elevated cardiac enzymes No known drug allergies.",I21.9,"Acute myocardial infarction, unspecified"
+"Chief complaint: bronchial asthma, episodic breathlessness triggered by dust, uses inhaler No known drug allergies.",J45.909,"Unspecified asthma, uncomplicated"
+"Chief complaint: hypertensive patient, bp uncontrolled, advised salt restriction and medication No known drug allergies.",I10,Essential (primary) hypertension
+"Assessment: painful urination with lower abdominal pain, urinary tract infection, antibiotics given Advised rest and hydration.",N39.0,"Urinary tract infection, site not specified"
+"Chief complaint: hypertensive patient, bp uncontrolled, advised salt restriction and medication",I10,Essential (primary) hypertension
+"Clinical note: patient complains of lower back pain after lifting, no leg weakness Advised rest and hydration.",M54.5,Low back pain
+"Assessment: type 2 diabetic, blood sugar uncontrolled, advised diet and insulin review Advised rest and hydration.",E11.9,Type 2 diabetes mellitus without complications
+"History: acute myocardial infarction, sweating, chest pain, elevated cardiac enzymes No known drug allergies.",I21.9,"Acute myocardial infarction, unspecified"
+"recurrent throbbing headache with nausea and photophobia, migraine",G43.909,"Migraine, unspecified, not intractable"
+"History: high fever with chills and cough, crackles on auscultation, diagnosed pneumonia No known drug allergies.",J18.9,"Pneumonia, unspecified organism"
+"History: essential hypertension, headache, elevated bp readings on repeated visits",I10,Essential (primary) hypertension
+"one sided headache with aura, vomiting, sensitivity to light and sound",G43.909,"Migraine, unspecified, not intractable"
+"Chief complaint: hypertensive patient, bp uncontrolled, advised salt restriction and medication Follow up in one week.",I10,Essential (primary) hypertension
+"History: lung infection with infiltrates on x-ray, breathlessness, started antibiotics",J18.9,"Pneumonia, unspecified organism"
+"Chief complaint: acute myocardial infarction, sweating, chest pain, elevated cardiac enzymes No known drug allergies.",I21.9,"Acute myocardial infarction, unspecified"
+"Chief complaint: hypertensive patient, bp uncontrolled, advised salt restriction and medication Advised rest and hydration.",I10,Essential (primary) hypertension
+"Clinical note: burning micturition, frequent urination, urine culture positive, uti",N39.0,"Urinary tract infection, site not specified"
+"Chief complaint: acute diarrhea with dehydration, nausea, suspected infective gastroenteritis, ORS given",A09,"Infectious gastroenteritis and colitis, unspecified"
+"patient with type 2 diabetes mellitus, elevated blood glucose, on metformin",E11.9,Type 2 diabetes mellitus without complications
+"heartburn and sour taste in mouth, worse when lying down, reflux disease",K21.9,Gastro-esophageal reflux disease without esophagitis
+"wheezing and shortness of breath, history of asthma, inhaler use",J45.909,"Unspecified asthma, uncomplicated"
+"Assessment: chronic low back pain, stiffness in lumbar region, physiotherapy advised",M54.5,Low back pain
+"Clinical note: loose stools, vomiting and abdominal cramps for two days, gastroenteritis Follow up in one week.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Chief complaint: sudden chest tightness with ECG changes and positive troponin, admitted to ICU Advised rest and hydration.",I21.9,"Acute myocardial infarction, unspecified"
+"Assessment: loose stools, vomiting and abdominal cramps for two days, gastroenteritis Advised rest and hydration.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Assessment: wheezing and shortness of breath, history of asthma, inhaler use No known drug allergies.",J45.909,"Unspecified asthma, uncomplicated"
+"dysuria and urgency, pus cells in urine, treated for urinary infection No known drug allergies.",N39.0,"Urinary tract infection, site not specified"
+"Assessment: high fever with chills and cough, crackles on auscultation, diagnosed pneumonia Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"essential hypertension, headache, elevated bp readings on repeated visits Follow up in one week.",I10,Essential (primary) hypertension
+"Chief complaint: patient with type 2 diabetes mellitus, elevated blood glucose, on metformin",E11.9,Type 2 diabetes mellitus without complications
+"Chief complaint: severe crushing chest pain radiating to left arm, ST elevation, troponin raised, heart attack",I21.9,"Acute myocardial infarction, unspecified"
+"Chief complaint: heartburn and sour taste in mouth, worse when lying down, reflux disease No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"lung infection with infiltrates on x-ray, breathlessness, started antibiotics",J18.9,"Pneumonia, unspecified organism"
+"History: high fever with chills and cough, crackles on auscultation, diagnosed pneumonia No known drug allergies.",J18.9,"Pneumonia, unspecified organism"
+"Clinical note: migraine attack, pulsating headache, relieved by rest in dark room and triptan Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"Assessment: loose stools, vomiting and abdominal cramps for two days, gastroenteritis Advised rest and hydration.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Assessment: lung infection with infiltrates on x-ray, breathlessness, started antibiotics Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"Assessment: long standing diabetes, high HbA1c, increased thirst and frequent urination Follow up in one week.",E11.9,Type 2 diabetes mellitus without complications
+"Clinical note: long standing diabetes, high HbA1c, increased thirst and frequent urination Advised rest and hydration.",E11.9,Type 2 diabetes mellitus without complications
+"Assessment: asthmatic patient with night cough and wheeze, salbutamol relief Advised rest and hydration.",J45.909,"Unspecified asthma, uncomplicated"
+"History: one sided headache with aura, vomiting, sensitivity to light and sound",G43.909,"Migraine, unspecified, not intractable"
+"chronic low back pain, stiffness in lumbar region, physiotherapy advised",M54.5,Low back pain
+"Clinical note: type 2 diabetic, blood sugar uncontrolled, advised diet and insulin review",E11.9,Type 2 diabetes mellitus without complications
+"Chief complaint: dysuria and urgency, pus cells in urine, treated for urinary infection Advised rest and hydration.",N39.0,"Urinary tract infection, site not specified"
+"Clinical note: fever, productive cough, chest x-ray shows lung consolidation, pneumonia",J18.9,"Pneumonia, unspecified organism"
+"History: acute diarrhea with dehydration, nausea, suspected infective gastroenteritis, ORS given Follow up in one week.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Chief complaint: chronic low back pain, stiffness in lumbar region, physiotherapy advised No known drug allergies.",M54.5,Low back pain
+"Assessment: recurrent throbbing headache with nausea and photophobia, migraine No known drug allergies.",G43.909,"Migraine, unspecified, not intractable"
+"History: loose stools, vomiting and abdominal cramps for two days, gastroenteritis Advised rest and hydration.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"History: asthmatic patient with night cough and wheeze, salbutamol relief No known drug allergies.",J45.909,"Unspecified asthma, uncomplicated"
+"wheezing and shortness of breath, history of asthma, inhaler use Follow up in one week.",J45.909,"Unspecified asthma, uncomplicated"
+"heartburn and sour taste in mouth, worse when lying down, reflux disease Follow up in one week.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Assessment: wheezing and shortness of breath, history of asthma, inhaler use No known drug allergies.",J45.909,"Unspecified asthma, uncomplicated"
+"History: recurrent throbbing headache with nausea and photophobia, migraine Follow up in one week.",G43.909,"Migraine, unspecified, not intractable"
+"severe crushing chest pain radiating to left arm, ST elevation, troponin raised, heart attack Advised rest and hydration.",I21.9,"Acute myocardial infarction, unspecified"
+"Assessment: recurrent throbbing headache with nausea and photophobia, migraine Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"History: sudden chest tightness with ECG changes and positive troponin, admitted to ICU Advised rest and hydration.",I21.9,"Acute myocardial infarction, unspecified"
+"Clinical note: watery diarrhoea and fever after street food, treated for stomach infection No known drug allergies.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"migraine attack, pulsating headache, relieved by rest in dark room and triptan Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"Assessment: severe crushing chest pain radiating to left arm, ST elevation, troponin raised, heart attack",I21.9,"Acute myocardial infarction, unspecified"
+"Assessment: asthmatic patient with night cough and wheeze, salbutamol relief No known drug allergies.",J45.909,"Unspecified asthma, uncomplicated"
+"Assessment: wheezing and shortness of breath, history of asthma, inhaler use Advised rest and hydration.",J45.909,"Unspecified asthma, uncomplicated"
+"History: lung infection with infiltrates on x-ray, breathlessness, started antibiotics",J18.9,"Pneumonia, unspecified organism"
+"Assessment: type 2 diabetic, blood sugar uncontrolled, advised diet and insulin review",E11.9,Type 2 diabetes mellitus without complications
+"Clinical note: asthmatic patient with night cough and wheeze, salbutamol relief No known drug allergies.",J45.909,"Unspecified asthma, uncomplicated"
+"Clinical note: one sided headache with aura, vomiting, sensitivity to light and sound",G43.909,"Migraine, unspecified, not intractable"
+"History: dysuria and urgency, pus cells in urine, treated for urinary infection Follow up in one week.",N39.0,"Urinary tract infection, site not specified"
+"Chief complaint: watery diarrhoea and fever after street food, treated for stomach infection No known drug allergies.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"Clinical note: sudden chest tightness with ECG changes and positive troponin, admitted to ICU Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"sudden chest tightness with ECG changes and positive troponin, admitted to ICU Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"chronic low back pain, stiffness in lumbar region, physiotherapy advised No known drug allergies.",M54.5,Low back pain
+"Clinical note: essential hypertension, headache, elevated bp readings on repeated visits Advised rest and hydration.",I10,Essential (primary) hypertension
+"painful urination with lower abdominal pain, urinary tract infection, antibiotics given Follow up in one week.",N39.0,"Urinary tract infection, site not specified"
+"Assessment: acute diarrhea with dehydration, nausea, suspected infective gastroenteritis, ORS given No known drug allergies.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"History: patient with type 2 diabetes mellitus, elevated blood glucose, on metformin Follow up in one week.",E11.9,Type 2 diabetes mellitus without complications
+"Chief complaint: wheezing and shortness of breath, history of asthma, inhaler use No known drug allergies.",J45.909,"Unspecified asthma, uncomplicated"
+"burning micturition, frequent urination, urine culture positive, uti Follow up in one week.",N39.0,"Urinary tract infection, site not specified"
+"Assessment: chronic low back pain, stiffness in lumbar region, physiotherapy advised Follow up in one week.",M54.5,Low back pain
+"Chief complaint: burning micturition, frequent urination, urine culture positive, uti No known drug allergies.",N39.0,"Urinary tract infection, site not specified"
+"Clinical note: burning chest pain after meals, acid regurgitation, gerd, given omeprazole No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Chief complaint: burning chest pain after meals, acid regurgitation, gerd, given omeprazole No known drug allergies.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"acid reflux symptoms, epigastric burning, improves with proton pump inhibitor Follow up in one week.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"Chief complaint: high fever with chills and cough, crackles on auscultation, diagnosed pneumonia",J18.9,"Pneumonia, unspecified organism"
+"History: one sided headache with aura, vomiting, sensitivity to light and sound Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"History: fever, productive cough, chest x-ray shows lung consolidation, pneumonia Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"Clinical note: migraine attack, pulsating headache, relieved by rest in dark room and triptan Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"Assessment: migraine attack, pulsating headache, relieved by rest in dark room and triptan Advised rest and hydration.",G43.909,"Migraine, unspecified, not intractable"
+"Clinical note: patient complains of lower back pain after lifting, no leg weakness",M54.5,Low back pain
+"watery diarrhoea and fever after street food, treated for stomach infection No known drug allergies.",A09,"Infectious gastroenteritis and colitis, unspecified"
+"type 2 diabetic, blood sugar uncontrolled, advised diet and insulin review No known drug allergies.",E11.9,Type 2 diabetes mellitus without complications
+"Chief complaint: sudden chest tightness with ECG changes and positive troponin, admitted to ICU No known drug allergies.",I21.9,"Acute myocardial infarction, unspecified"
+"Assessment: bronchial asthma, episodic breathlessness triggered by dust, uses inhaler Advised rest and hydration.",J45.909,"Unspecified asthma, uncomplicated"
+"Clinical note: heartburn and sour taste in mouth, worse when lying down, reflux disease Advised rest and hydration.",K21.9,Gastro-esophageal reflux disease without esophagitis
+"History: long standing diabetes, high HbA1c, increased thirst and frequent urination Follow up in one week.",E11.9,Type 2 diabetes mellitus without complications
+"lung infection with infiltrates on x-ray, breathlessness, started antibiotics Follow up in one week.",J18.9,"Pneumonia, unspecified organism"
+"Assessment: acute myocardial infarction, sweating, chest pain, elevated cardiac enzymes Follow up in one week.",I21.9,"Acute myocardial infarction, unspecified"
+"Clinical note: burning chest pain after meals, acid regurgitation, gerd, given omeprazole Advised rest and hydration.",K21.9,Gastro-esophageal reflux disease without esophagitis
